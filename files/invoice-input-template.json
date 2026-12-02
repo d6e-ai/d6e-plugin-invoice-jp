@@ -36,7 +36,7 @@
       "due_date": "<<支払期限 YYYY-MM-DD>>",
       "bank_info": "<<振込先銀行名 + 支店 + 口座種別 + 口座番号 + 口座名義>>"
     },
-    "notes": "<<備考（任意）>>"
+    "notes": "<<備考 (任意)>>"
   },
   "simplified_invoice": {
     "document_type": "simplified_invoice",
@@ -66,7 +66,7 @@
     ],
     "price_mode": "tax_included",
     "rounding_method": "floor",
-    "notes": "<<備考（任意）>>"
+    "notes": "<<備考 (任意)>>"
   },
   "return_invoice": {
     "document_type": "return_invoice",
@@ -97,8 +97,8 @@
     "return_info": {
       "original_document_number": "<<元の適格請求書番号>>",
       "return_date": "<<返還日 YYYY-MM-DD>>",
-      "reason": "<<返還事由（例: 商品不良による返品、値引き、割戻し等）>>"
+      "reason": "<<返還事由 (例: 商品不良による返品、値引き、割戻し等)>>"
     },
-    "notes": "<<備考（任意）>>"
+    "notes": "<<備考 (任意)>>"
   }
 }

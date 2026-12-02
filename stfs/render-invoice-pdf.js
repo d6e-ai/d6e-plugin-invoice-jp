@@ -523,9 +523,9 @@ if (renderedRows < items.length) {
   drawText(
     '※ 明細は紙面の都合で先頭 ' +
       renderedRows +
-      ' 行のみ表示しています（全 ' +
+      ' 行のみ表示しています (全 ' +
       items.length +
-      ' 行）。',
+      ' 行)。',
     CONTENT_LEFT,
     cursorY,
     9,
@@ -535,7 +535,7 @@ if (renderedRows < items.length) {
 }
 
 if (hasReducedItem) {
-  drawText('※ 印は軽減税率（8%）対象', CONTENT_LEFT, cursorY, 9, COLOR_MUTED);
+  drawText('※ 印は軽減税率 (8%) 対象', CONTENT_LEFT, cursorY, 9, COLOR_MUTED);
   cursorY -= 14;
 }
 
